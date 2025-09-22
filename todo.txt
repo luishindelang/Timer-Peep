@@ -1,0 +1,5 @@
+- pause nach letztem workout weg
+- peep für letztes workout intervall
+- wiederholungen nicht zurücksetzen
+- peep bei 75% vom workout
+- bei endless wiederholungen hochgehen
